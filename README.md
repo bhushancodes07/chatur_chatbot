@@ -73,7 +73,7 @@ chatur-chatbot/
 
 **Bhushan Baviskar and (Legendary 4's)**
 
-* GitHub: https://github.com/your-username
+* GitHub: https://github.com/bhushancodes07
 * Email: [bhushanbaviskar663@gmail.com](mailto:bhushanbaviskar663@gmail.com)
 
 ---
